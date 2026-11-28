@@ -1,0 +1,20 @@
+Architectures: amd64 all
+Codename: trixie
+Components: main
+Date: Sat, 28 Nov 2026 00:25:10 +0000
+Description: Bureau Ferrite OS pour Debian 13
+Label: Ferrite OS
+Origin: Ferrite
+Suite: trixie
+MD5Sum:
+ d82d0344e0b658a9d092209dbf2c2f7f             5952 main/binary-amd64/Packages
+ abe3fbdfd78daa8a53821c2ae5d10daa             2429 main/binary-amd64/Packages.gz
+SHA1:
+ e366e3f6494655a0dca222f5017b81c2c6cfdbc8             5952 main/binary-amd64/Packages
+ da98639fc6ebf12956c4d40cdeb207650fe96622             2429 main/binary-amd64/Packages.gz
+SHA256:
+ 54e88926dfb76abf1220024930209f785354f4d7725861cb7ef8355e9d0297de             5952 main/binary-amd64/Packages
+ 5eaa200a5487c785201ec62fb22c29875b5429707401ee23fb6f33d75f1ad240             2429 main/binary-amd64/Packages.gz
+SHA512:
+ 9a274b93725993adcf0dd68d7e8b1494d4d00dc6ae5bc7e8806f426689bda1a9ed125f4665da4aa2163feacdb31d27fa9cc0b01681b68d204558457ae8e02c98             5952 main/binary-amd64/Packages
+ 0595851b76c28b847cf846c8ca7a9435e09565be76a283e19704f7b41bf8d5517a3527c4f404621a206cd49bca197b404bef56e3605ed6a0d65e1580cb50aa4b             2429 main/binary-amd64/Packages.gz

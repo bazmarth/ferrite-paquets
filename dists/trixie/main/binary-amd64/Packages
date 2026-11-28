@@ -1,0 +1,121 @@
+Package: ferrite-apps
+Architecture: amd64
+Version: 0.1.0+202611280023
+Priority: optional
+Section: x11
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 29096
+Depends: libc6 (>= 2.39), libcrypt1 (>= 1:4.1.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.14.0), libegl1, libgl1, libwayland-client0, libwayland-egl1, libxkbcommon0
+Recommends: xdg-utils, flatpak, fonts-noto-color-emoji
+Conflicts: ferrite-textedit
+Replaces: ferrite-textedit
+Filename: pool/main/ferrite-apps_0.1.0+202611280023_amd64.deb
+Size: 8152360
+MD5sum: c777bb83d5b8f9b208725d63db58ee73
+SHA1: 3483ab07e2e9375d4ad50da38db23e08a15f1ffe
+SHA256: 14ed7bdbc32129bdb259471455df52225de34470158c9194cbcc340978ba1cf3
+SHA512: 049b56d1612cf2cb558653a8cc474ea8d0967c2e0b9bd718a3e28e4af21f7631970fbfe28db2583956ec7fc277868124828b4843c2581557eefba0b50936ad9a
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: applications de Ferrite OS
+ Fichiers, Paramètres, Logithèque, TextEdit, Musique, Vidéos, Visionneuse,
+ PDF, Bienvenue et l'installateur, réunis dans le programme ferrite-apps.
+
+Package: ferrite-desktop
+Architecture: all
+Version: 0.1.0+202611280023
+Priority: optional
+Section: metapackages
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 0
+Depends: ferrite-shell (= 0.1.0+202611280023), ferrite-apps (= 0.1.0+202611280023), xdg-desktop-portal-ferrite (= 0.1.0+202611280023)
+Recommends: ferrite-visage (= 0.1.0+202611280023)
+Filename: pool/main/ferrite-desktop_0.1.0+202611280023_all.deb
+Size: 1632
+MD5sum: 5986047b390d4c964a2a53fce53e2619
+SHA1: 78de9d8cf86b6a301a563fc9ed3dc05efd59eadb
+SHA256: f6b516fbe52908c9df0824fde7d5fd4ce31c869636059b946ed497a403967553
+SHA512: 133ce95519c254937b5a5e3cdde01c5f64d7c636391e875c33b40083871942e8f252129266254e7af8fa15dd59761dcb3f4597733a8046f5956c4c6535e1f308
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: bureau Ferrite OS complet
+ Installe le bureau Ferrite, ses applications et son portail, et branche
+ le dépôt apt de Ferrite pour en recevoir les mises à jour.
+
+Package: ferrite-shell
+Architecture: amd64
+Version: 0.1.0+202611280023
+Priority: optional
+Section: x11
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 21848
+Depends: libc6 (>= 2.39), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.2), libinput10 (>= 1.19.1), libseat1 (>= 0.5.0), libudev1 (>= 183), libxkbcommon0 (>= 0.5.0), libegl1, libgles2, libgl1-mesa-dri, dbus-user-session
+Recommends: greetd, xwayland, foot, fish, network-manager, pipewire, wireplumber, ferrite-apps
+Suggests: ferrite-visage
+Filename: pool/main/ferrite-shell_0.1.0+202611280023_amd64.deb
+Size: 5812480
+MD5sum: 214f88fcf679b55e130952f3fde60075
+SHA1: 2da2394510531725e538e7dc3a748aa91508347f
+SHA256: 5f575213dae7ce21709b12ca225977e2c3645d6e3b46768e9ccc8b0e20794c82
+SHA512: a84c5d1b5b1bf179d8631c54ceb5919a595c6cef4d6757a69c1d6485c8cc80d078fe0fd95fa59f06c7eed33a9023eeade071ec0551a140c9a8e814cbc217d354
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: bureau Ferrite (compositeur Wayland)
+ Le bureau de Ferrite OS : compositeur Wayland, barre, Dock, centre de contrôle,
+ écran de verrouillage et écran de connexion (greetd), avec la session qui le
+ lance et le relance après un plantage.
+
+Package: ferrite-visage-modeles
+Architecture: all
+Version: 2023.3
+Priority: optional
+Section: x11
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 38020
+Filename: pool/main/ferrite-visage-modeles_2023.3_all.deb
+Size: 35882428
+MD5sum: b6f6a39c5ee33c02446e5f60dd57d78a
+SHA1: 6c450d4c8b4eac685aa0bc66cef3e72319731f77
+SHA256: 2f816874dd2ae7bd05d5463c4a9a22221366f1a3773c164798b4f009a6b1808d
+SHA512: 7d33e454ace0ad637ef79ab9be031fa247574404faab64c9db1cf38dabdf887f5f2a6e418aaf22793f9fbf55d7f5eb4ae983c4fbfc8b449001a575c71fc6d95a
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: modèles du déverrouillage par le visage
+ Modèles YuNet (détection) et SFace (reconnaissance) d'OpenCV Zoo, licence
+ Apache 2.0, utilisés par ferrite-visage.
+
+Package: ferrite-visage
+Architecture: amd64
+Version: 0.1.0+202611280023
+Priority: optional
+Section: x11
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 16356
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.54.0), libgstreamer-plugins-base1.0-0 (>= 1.10.0), libgstreamer1.0-0 (>= 1.0.0), ferrite-visage-modeles (>= 2023.3)
+Filename: pool/main/ferrite-visage_0.1.0+202611280023_amd64.deb
+Size: 3272376
+MD5sum: 622ac8923e51cefa20d89b8fbaf1a4ba
+SHA1: afd1dcafa53947dc0470221450e31681c0c62dcf
+SHA256: 24aae22eb9f1e75d52fad4fb543d7ef734b82319fb6f648b1c2ff5b7c38d96e6
+SHA512: 48d5b390ba1334785477cc4daf4028609f5f32d42b3c2b6840be908f3a9217ff743ba978024d8a3c529bdbd1edde044b1774be22608c9bb5eb1eae8b5413fe0a
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: déverrouillage de Ferrite par le visage
+ Reconnaissance du visage par la caméra infrarouge pour l'écran de
+ verrouillage.
+
+Package: xdg-desktop-portal-ferrite
+Architecture: amd64
+Version: 0.1.0+202611280023
+Priority: optional
+Section: x11
+Maintainer: Ferrite OS <noreply@ferrite.invalid>
+Installed-Size: 2376
+Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), xdg-desktop-portal
+Recommends: xdg-desktop-portal-gtk
+Filename: pool/main/xdg-desktop-portal-ferrite_0.1.0+202611280023_amd64.deb
+Size: 701144
+MD5sum: 0de32e3c8750c0bece10f3f43605541e
+SHA1: 659b3fa356411277706ca7d459843a6dd11966a2
+SHA256: 7d80c324cfcd7f1944745c6b15330b8916ee69e5a2dec629443a84b5a77c4673
+SHA512: 6085c0d73164ed2f930b7c050632614d2c5e12f08bf594b20add3f9aea3d43744b400260d42ea5c7f5fa1c7e4980917c87703f07a534e651bc9f0ea234625b46
+Homepage: https://bazmarth.github.io/ferrite-paquets
+Description: sélecteur de fichiers de Ferrite pour les applications
+ Portail xdg-desktop-portal du bureau Ferrite : les applications (Flatpak,
+ navigateurs…) ouvrent et enregistrent leurs fichiers avec le sélecteur Ferrite.
+
